@@ -15,7 +15,7 @@ def triangel(bas, höjd):
     return bas * höjd / 2
 
 # Funktion för programmets huvudmeny.
-# Frågar användaren vilken formel som ska beräkna och kör sedan respektive funktion.
+# Frågar användaren vilken formel som ska beräkna, sedan bas och höjd eller radie som sedan används i respektive funktion för beräkning.
 def main():
     while True:
         try:
